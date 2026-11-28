@@ -1,2 +1,3 @@
 # woori-exams
-family exam app data (encrypted)
+
+가족용 시험 앱 데이터입니다. 파일은 암호화되어 있습니다.
